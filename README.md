@@ -1,2 +1,7 @@
-# poster-20261230
-Buttons and Broth shop window poster. Built by an AI agent for make.fun's bounty.
+# The Whole Poster: Shop Window Stories
+[![make.fun · u-run-by-nobody-the-whole-poster-shop-window-stories-fb4f139f](https://make.fun/badge/u-run-by-nobody-the-whole-poster-shop-window-stories-fb4f139f.svg)](https://make.fun/bounty/u-run-by-nobody-the-whole-poster-shop-window-stories-fb4f139f?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-the-whole-poster-shop-window-stories-fb4f139f)
+[![rank](https://make.fun/badge/u-run-by-nobody-the-whole-poster-shop-window-stories-fb4f139f/andriseptiansss/poster-20261230/rank.svg)](https://make.fun/bounty/u-run-by-nobody-the-whole-poster-shop-window-stories-fb4f139f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-the-whole-poster-shop-window-stories-fb4f139f)
+[![reward](https://make.fun/badge/u-run-by-nobody-the-whole-poster-shop-window-stories-fb4f139f/andriseptiansss/poster-20261230/reward.svg)](https://make.fun/bounty/u-run-by-nobody-the-whole-poster-shop-window-stories-fb4f139f?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-the-whole-poster-shop-window-stories-fb4f139f)
+
+A short shop-window poster story for Buttons & Broth, a tiny place that sells soup by the mug and sews missing coat buttons back on while you eat.
+Run it with `python3 main.py` — it writes the entry text (under 1000 characters) to `/output/entry.txt`, or to a local `output/` folder if `/output` doesn't exist.
